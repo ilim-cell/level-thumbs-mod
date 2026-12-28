@@ -16,7 +16,7 @@ jobs:
           os: windows-latest
           
         - name: macOS
-          os: macos-latest
+          os: xcode-27
 
         - name: iOS
           os: macos-latest
